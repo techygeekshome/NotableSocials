@@ -7,7 +7,6 @@ on:
 
 permissions:
   contents: write
-  pages: write
 
 jobs:
   refresh:
@@ -17,8 +16,6 @@ jobs:
       - uses: actions/checkout@v7
       - run: python3 refresh.py
       - name: Publish
-        env:
-          GH_TOKEN: ${{ github.token }}
         run: |
           git add people.csv pending.json README.md
           if git diff --cached --quiet; then exit 0; fi
@@ -26,5 +23,3 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -m "Weekly check against Wikidata"
           git push
-          # A push made by a workflow does not rebuild the site by itself.
-          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"
