@@ -80,7 +80,7 @@ const el = (tag, text, cls) => { const e = document.createElement(tag); if (text
 const initial = p => { const c = plain(p.name)[0].toUpperCase(); return /[A-Z]/.test(c) ? c : "#"; };
 let people = [];
 
-// Minimal CSV: check.py guarantees no quotes or commas inside values.
+// Minimal CSV: build.py guarantees no quotes or commas inside values.
 function parse(text) {
   const [head, ...rows] = text.trim().split(/\r?\n/).map(l => l.split(","));
   return rows.map(r => Object.fromEntries(head.map((k, i) => [k, r[i]])));
