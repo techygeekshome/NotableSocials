@@ -2,6 +2,8 @@
 
 A directory of the social media accounts of footballers, actors, musicians, models and other public figures: Instagram, X, TikTok, YouTube and Facebook.
 
+**[Search the list](https://techygeekshome.github.io/NotableSocials/)** by name, handle, profession or platform, or scroll down to browse it here.
+
 Accounts come from Wikidata and haven't all been checked by hand. See [where the handles come from](#where-the-handles-come-from), or [ask for a correction or removal](#corrections-and-removals).
 
 <!-- list start -->
