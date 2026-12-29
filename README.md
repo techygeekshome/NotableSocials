@@ -698,6 +698,8 @@ Most accounts come from Wikidata and haven't been checked by hand. See [where th
 
 Everything here is also in [people.csv](people.csv). Handles come from [Wikidata](https://www.wikidata.org/), which anyone can edit, except where the `instagram_source` column links to the page that shows the handle instead. The accounts themselves haven't been opened to check them, and they change hands and names, so look for the platform's own verification badge before relying on one.
 
+The list is checked against Wikidata every Monday. A change there is only used if it is still there a week later, which keeps out most mistakes and vandalism; until then it waits in [pending.json](pending.json). Handles with an `instagram_source` are left alone, and new people are added by hand.
+
 This is an independent list. It isn't run by, or connected to, anyone on it.
 
 ## Who can be listed
@@ -711,7 +713,7 @@ This is an independent list. It isn't run by, or connected to, anyone on it.
 
 Open an issue to correct an entry. If you're listed and don't want to be, open an issue and you'll be removed.
 
-To suggest a change yourself, edit `people.csv`, run `python build.py`, and open a pull request that says where the handle came from.
+To suggest a change yourself, edit `people.csv`, run `python build.py`, and open a pull request that says where the handle came from. Correct Wikidata too, or the weekly check will put its version back.
 
 ## Licence
 
