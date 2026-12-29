@@ -7,7 +7,7 @@ A directory of the social media accounts of footballers, actors, musicians, mode
 Most accounts come from Wikidata and haven't been checked by hand. See [where the handles come from](#where-the-handles-come-from), or [ask for a correction or removal](#corrections-and-removals).
 
 <!-- list start -->
-**644 people.** Jump to: [Actors](#actors) (120) · [Footballers](#footballers) (384) · [Models](#models) (10) · [Music](#music) (49) · [Other sport](#other-sport) (33) · [Politics](#politics) (3) · [TV and media](#tv-and-media) (44) · [Other](#other) (1)
+**654 people.** Jump to: [Actors](#actors) (122) · [Footballers](#footballers) (386) · [Models](#models) (10) · [Music](#music) (49) · [Other sport](#other-sport) (34) · [Politics](#politics) (4) · [TV and media](#tv-and-media) (48) · [Other](#other) (1)
 
 ## Actors
 
@@ -57,6 +57,7 @@ Most accounts come from Wikidata and haven't been checked by hand. See [where th
 | Helen Flanagan | [hjgflanagan](https://www.instagram.com/hjgflanagan/) | [helenflanagan1](https://x.com/helenflanagan1) |  |  |  |
 | Idris Elba | [idriselba](https://www.instagram.com/idriselba/) | [idriselba](https://x.com/idriselba) | [idriselba](https://www.tiktok.com/@idriselba) | [Channel](https://www.youtube.com/channel/UCKwgxMjm8XMIxgoIclKoNkQ) | [idriselba](https://www.facebook.com/idriselba) |
 | Isabel Hodgins | [isabelhodgins](https://www.instagram.com/isabelhodgins/) |  |  |  |  |
+| Jack P. Shepherd | [jackpshepherd88](https://www.instagram.com/jackpshepherd88/) |  |  |  |  |
 | James Gunn | [jamesgunn](https://www.instagram.com/jamesgunn/) | [JamesGunn](https://x.com/JamesGunn) |  |  | [jgunn](https://www.facebook.com/jgunn) |
 | Jason Momoa | [prideofgypsies](https://www.instagram.com/prideofgypsies/) | [PrideOfGypsiesJ](https://x.com/PrideOfGypsiesJ) |  | [Channel](https://www.youtube.com/channel/UCFxYS96QzxM9qSsT6ruFH1g) |  |
 | Jenna Coleman | [jenna\_coleman\_](https://www.instagram.com/jenna_coleman_/) | [Jenna\_Coleman\_](https://x.com/Jenna_Coleman_) |  |  |  |
@@ -101,6 +102,7 @@ Most accounts come from Wikidata and haven't been checked by hand. See [where th
 | Miranda Rae Mayo | [mrmayo](https://www.instagram.com/mrmayo/) | [msmayoalldayo](https://x.com/msmayoalldayo) |  |  |  |
 | Natalie Portman | [natalieportman](https://www.instagram.com/natalieportman/) |  |  | [Channel](https://www.youtube.com/channel/UC4cE3QSjaeAoDknui7QmEqw) |  |
 | Nathalie Emmanuel | [nathalieemmanuel](https://www.instagram.com/nathalieemmanuel/) | [missnemmanuel](https://x.com/missnemmanuel) |  |  |  |
+| Nikki Sanderson | [niknaksanderson](https://www.instagram.com/niknaksanderson/) |  |  |  |  |
 | Olivia Munn | [oliviamunn](https://www.instagram.com/oliviamunn/) | [oliviamunn](https://x.com/oliviamunn) |  |  | [realoliviamunn](https://www.facebook.com/realoliviamunn) |
 | Pamela Anderson | [pamelaanderson](https://www.instagram.com/pamelaanderson/) |  |  |  | [pamelaandersonfoundation](https://www.facebook.com/pamelaandersonfoundation) |
 | Paula Lane | [paula\_laney](https://www.instagram.com/paula_laney/) |  |  |  |  |
@@ -355,6 +357,7 @@ Most accounts come from Wikidata and haven't been checked by hand. See [where th
 | Kylian Mbappé | [k.mbappe](https://www.instagram.com/k.mbappe/) | [KMbappe](https://x.com/KMbappe) |  | [Channel](https://www.youtube.com/channel/UCTiJGWJiDJYlMQYUchNrHkA) | [kylianmbappeofficiel](https://www.facebook.com/kylianmbappeofficiel) |
 | Kōta Takai | [kota\_takai.29](https://www.instagram.com/kota_takai.29/) |  |  |  |  |
 | Lauren Hemp | [lauren\_hemp](https://www.instagram.com/lauren_hemp/) | [lauren\_\_hemp](https://x.com/lauren__hemp) |  |  | [lauren.hemp.7](https://www.facebook.com/lauren.hemp.7) |
+| Lee Hendrie | [leehendrie77](https://www.instagram.com/leehendrie77/) |  |  |  |  |
 | Leif Davis | [leifdavis40](https://www.instagram.com/leifdavis40/) |  |  |  |  |
 | Leny Yoro | [lenyyoro](https://www.instagram.com/lenyyoro/) |  |  |  |  |
 | Leon Goretzka | [leon\_goretzka](https://www.instagram.com/leon_goretzka/) | [leongoretzka\_](https://x.com/leongoretzka_) |  |  | [LeonGoretzka](https://www.facebook.com/LeonGoretzka) |
@@ -475,6 +478,7 @@ Most accounts come from Wikidata and haven't been checked by hand. See [where th
 | Shea Lacey | [shealacey](https://www.instagram.com/shealacey/) |  |  |  |  |
 | Sidiki Cherif | [s.cherif26](https://www.instagram.com/s.cherif26/) |  |  |  |  |
 | Souza | [jjoaosouza6](https://www.instagram.com/jjoaosouza6/) |  |  |  |  |
+| Stan Collymore | [stancollymore](https://www.instagram.com/stancollymore/) | [StanCollymore](https://x.com/StanCollymore) |  |  |  |
 | Stefanos Tzimas | [steftzimas](https://www.instagram.com/steftzimas/) |  |  |  | [Stefanos-Tzimas](https://www.facebook.com/Stefanos-Tzimas) |
 | Stephen Mfuni | [stephmfuni08](https://www.instagram.com/stephmfuni08/) |  |  |  |  |
 | Sverre Nypan | [sverrenypan](https://www.instagram.com/sverrenypan/) |  |  |  |  |
@@ -603,6 +607,7 @@ Most accounts come from Wikidata and haven't been checked by hand. See [where th
 | Carmen Jordá | [carmenjorda](https://www.instagram.com/carmenjorda/) | [CarmenJorda](https://x.com/CarmenJorda) |  |  | [carmenjordaofficial](https://www.facebook.com/carmenjordaofficial) |
 | Cassie Lee | [cassielee](https://www.instagram.com/cassielee/) |  | [peyrofromtheblock](https://www.tiktok.com/@peyrofromtheblock) |  | [WWEPeytonRoyce](https://www.facebook.com/WWEPeytonRoyce) |
 | Charlotte Flair | [charlottewwe](https://www.instagram.com/charlottewwe/) | [MsCharlotteWWE](https://x.com/MsCharlotteWWE) | [mscharlotteflair](https://www.tiktok.com/@mscharlotteflair) |  | [CharlotteWithFlair](https://www.facebook.com/CharlotteWithFlair) |
+| CJ Perry | [thecjperry](https://www.instagram.com/thecjperry/) |  | [thelanawwe3](https://www.tiktok.com/@thelanawwe3) | [Channel](https://www.youtube.com/channel/UCbARGW64ZVur1eTmXvjTS9Q) | [WWELana](https://www.facebook.com/WWELana) |
 | Dave Bautista | [davebautista](https://www.instagram.com/davebautista/) | [DaveBautista](https://x.com/DaveBautista) |  |  | [DMB.Official](https://www.facebook.com/DMB.Official) |
 | Dwayne Johnson | [therock](https://www.instagram.com/therock/) | [TheRock](https://x.com/TheRock) | [therock](https://www.tiktok.com/@therock) | [Channel](https://www.youtube.com/channel/UCBdw4dLCLLHmTgAOnW4V0hQ) | [DwayneJohnson](https://www.facebook.com/DwayneJohnson) |
 | Emma Raducanu | [emmaraducanu](https://www.instagram.com/emmaraducanu/) | [emmaraducanu](https://x.com/emmaraducanu) |  |  | [EmmaRaducanu](https://www.facebook.com/EmmaRaducanu) |
@@ -634,6 +639,7 @@ Most accounts come from Wikidata and haven't been checked by hand. See [where th
 
 | Name | Instagram | X | TikTok | YouTube | Facebook |
 |---|---|---|---|---|---|
+| Andy Burnham | [andy.burnham](https://www.instagram.com/andy.burnham/) | [andyburnham](https://x.com/andyburnham) | [andy.burnham](https://www.tiktok.com/@andy.burnham) | [Channel](https://www.youtube.com/channel/UC1MilwN6w218OFkgRrR2RMA) | [burnhamgm](https://www.facebook.com/burnhamgm) |
 | Karoline Leavitt | [karolineleavitt](https://www.instagram.com/karolineleavitt/) |  |  |  | [KarolineLeavittNH](https://www.facebook.com/KarolineLeavittNH) |
 | Katie Hopkins | [\_katie\_hopkins\_](https://www.instagram.com/_katie_hopkins_/) | [kthopkins](https://x.com/kthopkins) |  | [Channel](https://www.youtube.com/channel/UChEsvbVnMaig93kBhhNSSmQ) | [KatieHopkinsKH](https://www.facebook.com/KatieHopkinsKH) |
 | Nigel Farage | [nigel\_farage](https://www.instagram.com/nigel_farage/) | [Nigel\_Farage](https://x.com/Nigel_Farage) | [nigel\_farage](https://www.tiktok.com/@nigel_farage) | [Channel](https://www.youtube.com/channel/UCmNMWQk53SZaN0WI6bnq1Gw) | [nigelfarageofficial](https://www.facebook.com/nigelfarageofficial) |
@@ -647,8 +653,10 @@ Most accounts come from Wikidata and haven't been checked by hand. See [where th
 | Brooke Monk | [brookemonk](https://www.instagram.com/brookemonk/) |  | [brookemonk\_](https://www.tiktok.com/@brookemonk_) | [Channel](https://www.youtube.com/channel/UC73sF-7Ihcs1HpnXEEXZ2ew) |  |
 | Carol Vorderman | [carolvorders](https://www.instagram.com/carolvorders/) | [carolvorders](https://x.com/carolvorders) |  |  |  |
 | Charli D'Amelio | [charlidamelio](https://www.instagram.com/charlidamelio/) | [charlidamelio](https://x.com/charlidamelio) | [charlidamelio](https://www.tiktok.com/@charlidamelio) | [Channel](https://www.youtube.com/channel/UCi3OE-aN09WOcN9d2stCvPg) | [thecharlidamelio](https://www.facebook.com/thecharlidamelio) |
+| Charly Arnolt | [charlyontv](https://www.instagram.com/charlyontv/) |  |  |  |  |
 | Chloe Madeley | [madeleychloe](https://www.instagram.com/madeleychloe/) | [MadeleyChloe](https://x.com/MadeleyChloe) |  |  |  |
 | Chris Harris | [harrismonkey](https://www.instagram.com/harrismonkey/) | [harrismonkey](https://x.com/harrismonkey) |  |  |  |
+| Clair Buckley | [clairbuckley](https://www.instagram.com/clairbuckley/) |  |  |  |  |
 | David Attenborough | [davidattenborough](https://www.instagram.com/davidattenborough/) |  |  | [Channel](https://www.youtube.com/channel/UC3p3WtGCfeVRvt3ytWNHQAg) |  |
 | Elle Brooke | [thedumbledong](https://www.instagram.com/thedumbledong/) | [ellebrookeuk](https://x.com/ellebrookeuk) | [iamellebrooke](https://www.tiktok.com/@iamellebrooke) | [Channel](https://www.youtube.com/channel/UC0CAiBisspaWdGkVWXKoY6w) |  |
 | Ellie Taylor | [elliejanetaylor](https://www.instagram.com/elliejanetaylor/) | [EllieJaneTaylor](https://x.com/EllieJaneTaylor) |  |  | [EllieTaylorComedy](https://www.facebook.com/EllieTaylorComedy) |
@@ -662,6 +670,7 @@ Most accounts come from Wikidata and haven't been checked by hand. See [where th
 | Helen Skelton | [helenskelton](https://www.instagram.com/helenskelton/) | [HelenSkelton](https://x.com/HelenSkelton) |  |  |  |
 | Holly Willoughby | [hollywilloughby](https://www.instagram.com/hollywilloughby/) | [hollywills](https://x.com/hollywills) |  |  | [hollywilloughby](https://www.facebook.com/hollywilloughby) |
 | Jake Paul | [jakepaul](https://www.instagram.com/jakepaul/) | [jakepaul](https://x.com/jakepaul) | [jakepaul](https://www.tiktok.com/@jakepaul) | [Channel](https://www.youtube.com/channel/UCcgVECVN4OKV6DH1jLkqmcA) | [jakepaul](https://www.facebook.com/jakepaul) |
+| Jenni Falconer | [jennifalconer](https://www.instagram.com/jennifalconer/) |  |  |  |  |
 | Jonathan Ross | [mewossy](https://www.instagram.com/mewossy/) | [wossy](https://x.com/wossy) |  |  |  |
 | Josie Gibson | [josiegibson85](https://www.instagram.com/josiegibson85/) |  |  |  |  |
 | Kady McDermott | [kadymcdermott](https://www.instagram.com/kadymcdermott/) |  |  |  |  |
@@ -678,6 +687,7 @@ Most accounts come from Wikidata and haven't been checked by hand. See [where th
 | Maura Higgins | [maurahiggins](https://www.instagram.com/maurahiggins/) |  |  |  |  |
 | MrBeast | [mrbeast](https://www.instagram.com/mrbeast/) | [MrBeast](https://x.com/MrBeast) | [mrbeast](https://www.tiktok.com/@mrbeast) | [Channel](https://www.youtube.com/channel/UCX6OQ3DkcsbYNE6H8uQQuVA) | [MrBeast6000](https://www.facebook.com/MrBeast6000) |
 | Nadiya Bychkova | [nadiyabychkova](https://www.instagram.com/nadiyabychkova/) | [nadiyabychkova](https://x.com/nadiyabychkova) |  |  |  |
+| Natalie Pike | [nataliepikepresenter](https://www.instagram.com/nataliepikepresenter/) |  |  |  |  |
 | Natalie Pinkham | [natalie\_pinkham](https://www.instagram.com/natalie_pinkham/) | [NataliePinkham](https://x.com/NataliePinkham) |  |  |  |
 | Polly James | [pollyjames](https://www.instagram.com/pollyjames/) | [PollyJames](https://x.com/PollyJames) |  |  |  |
 | Princess Andre | [princess\_andre](https://www.instagram.com/princess_andre/) |  |  |  |  |
@@ -696,7 +706,7 @@ Most accounts come from Wikidata and haven't been checked by hand. See [where th
 
 ## Where the handles come from
 
-Everything here is also in [people.csv](people.csv). Handles come from [Wikidata](https://www.wikidata.org/), which anyone can edit, except where the `instagram_source` column links to the page that shows the handle instead. The accounts themselves haven't been opened to check them, and they change hands and names, so look for the platform's own verification badge before relying on one.
+Everything here is also in [people.csv](people.csv). Handles come from [Wikidata](https://www.wikidata.org/), which anyone can edit, except where the `instagram_source` column says otherwise: it links to the page that shows the handle, or says that the maintainer confirmed it. The accounts themselves haven't been opened to check them, and they change hands and names, so look for the platform's own verification badge before relying on one.
 
 The list is checked against Wikidata every Monday. A change there is only used if it is still there a week later, which keeps out most mistakes and vandalism; until then it waits in [pending.json](pending.json). Handles with an `instagram_source` are left alone, and new people are added by hand.
 

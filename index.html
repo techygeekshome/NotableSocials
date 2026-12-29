@@ -62,8 +62,8 @@ footer p { max-width: 70ch; margin: 0 0 12px; }
   <div id="list"></div>
 </main>
 <footer><div class="wrap">
-  <p>Most handles come from <a href="https://www.wikidata.org/">Wikidata</a>, which anyone can edit, and accounts change hands and names. Check for the platform's own verification badge before you rely on one.</p>
-  <p>This is an independent list. It isn't run by, or connected to, anyone on it. To correct or remove an entry, <a href="https://github.com/techygeekshome/NotableSocials/issues">open an issue on GitHub</a>.</p>
+  <p>Most handles come from <a href="https://www.wikidata.org/" target="_blank" rel="noopener">Wikidata</a>, which anyone can edit, and accounts change hands and names. Check for the platform's own verification badge before you rely on one.</p>
+  <p>This is an independent list. It isn't run by, or connected to, anyone on it. To correct or remove an entry, <a href="https://github.com/techygeekshome/NotableSocials/issues" target="_blank" rel="noopener">open an issue on GitHub</a>.</p>
   <p><a href="people.csv" download>Download the full list (CSV)</a></p>
 </div></footer>
 <script>
@@ -93,11 +93,12 @@ function row(p) {
     if (!p[key]) continue;
     const a = el("a");
     a.href = url(encodeURIComponent(p[key]));
+    a.target = "_blank";
     a.rel = "noopener nofollow";
     // YouTube and some Facebook values are ID codes, not names worth showing.
     const code = key === "youtube" || /^\d+$/.test(p[key]);
     a.append(...(code ? [el("u", label)] : [el("i", label), el("u", (key === "facebook" ? "" : "@") + p[key])]));
-    a.setAttribute("aria-label", `${p.name} on ${label}`);
+    a.setAttribute("aria-label", `${p.name} on ${label} (opens in a new window)`);
     links.append(a);
   }
   li.append(who, links);

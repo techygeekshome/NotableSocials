@@ -14,7 +14,7 @@ def claims_for(ids):
     out = {}
     for i in range(0, len(ids), 50):
         url = "https://www.wikidata.org/w/api.php?" + urllib.parse.urlencode(
-            {"action": "wbgetentities", "props": "claims", "ids": "|".join(ids[i:i+50]), "format": "json", "formatversion": 2, "maxlag": 5})
+            {"action": "wbgetentities", "props": "claims", "ids": "|".join(ids[i:i+50]), "format": "json", "formatversion": 2})
         for attempt in range(6):
             try:
                 req = urllib.request.Request(url, headers={"User-Agent": "social-accounts-refresh/1.0"})
