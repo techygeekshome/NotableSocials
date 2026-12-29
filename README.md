@@ -4,10 +4,10 @@ A directory of the social media accounts of footballers, actors, musicians, mode
 
 **[Search the list](https://techygeekshome.github.io/NotableSocials/)** by name, handle, profession or platform, or scroll down to browse it here.
 
-Accounts come from Wikidata and haven't all been checked by hand. See [where the handles come from](#where-the-handles-come-from), or [ask for a correction or removal](#corrections-and-removals).
+Most accounts come from Wikidata and haven't been checked by hand. See [where the handles come from](#where-the-handles-come-from), or [ask for a correction or removal](#corrections-and-removals).
 
 <!-- list start -->
-**605 people.** Jump to: [Actors](#actors) (102) · [Footballers](#footballers) (378) · [Models](#models) (10) · [Music](#music) (47) · [Other sport](#other-sport) (31) · [Politics](#politics) (3) · [TV and media](#tv-and-media) (33) · [Other](#other) (1)
+**644 people.** Jump to: [Actors](#actors) (120) · [Footballers](#footballers) (384) · [Models](#models) (10) · [Music](#music) (49) · [Other sport](#other-sport) (33) · [Politics](#politics) (3) · [TV and media](#tv-and-media) (44) · [Other](#other) (1)
 
 ## Actors
 
@@ -16,6 +16,7 @@ Accounts come from Wikidata and haven't all been checked by hand. See [where the
 | Adam Sandler | [adamsandler](https://www.instagram.com/adamsandler/) | [AdamSandler](https://x.com/AdamSandler) |  |  | [Sandler](https://www.facebook.com/Sandler) |
 | Adrien Brody | [adrienbrody](https://www.instagram.com/adrienbrody/) | [adrienbrody](https://x.com/adrienbrody) |  |  |  |
 | Aimee Lou Wood | [aimeelouwood](https://www.instagram.com/aimeelouwood/) |  |  |  |  |
+| Alexandra Daddario | [alexandradaddario](https://www.instagram.com/alexandradaddario/) | [AADaddario](https://x.com/AADaddario) | [aadaddario](https://www.tiktok.com/@aadaddario) | [Channel](https://www.youtube.com/channel/UCIU3ZZKZxT5e7OBA5avh5VQ) | [alexandra.daddario.5439](https://www.facebook.com/alexandra.daddario.5439) |
 | Alison Brie | [alisonbrie](https://www.instagram.com/alisonbrie/) | [alisonbrie](https://x.com/alisonbrie) |  |  |  |
 | Alyson Hannigan | [alysonhannigan](https://www.instagram.com/alysonhannigan/) | [alydenisof](https://x.com/alydenisof) |  |  |  |
 | Angelina Jolie | [angelinajolie](https://www.instagram.com/angelinajolie/) |  |  |  |  |
@@ -25,30 +26,37 @@ Accounts come from Wikidata and haven't all been checked by hand. See [where the
 | Anthony Mackie | [anthonymackie](https://www.instagram.com/anthonymackie/) | [AnthonyMackie](https://x.com/AnthonyMackie) |  |  | [OfficialAnthonyMackiePage](https://www.facebook.com/OfficialAnthonyMackiePage) |
 | Ariel Winter | [arielwinter](https://www.instagram.com/arielwinter/) | [arielwinter1](https://x.com/arielwinter1) | [arielwinter](https://www.tiktok.com/@arielwinter) | [Channel](https://www.youtube.com/channel/UC7mCF-ecIY2mIsMkI6KodIg) | [iam.arielwinter](https://www.facebook.com/iam.arielwinter) |
 | Beth Behrs | [bethbehrs](https://www.instagram.com/bethbehrs/) | [BethBehrs](https://x.com/BethBehrs) | [bethbehrs](https://www.tiktok.com/@bethbehrs) | [Channel](https://www.youtube.com/channel/UCwVnn2463xreYobEH-YoO3A) | [Beth-Behrs-190519859757](https://www.facebook.com/Beth-Behrs-190519859757) |
+| Blake Harrison | [blakeharrisonreal](https://www.instagram.com/blakeharrisonreal/) | [blakeharrison23](https://x.com/blakeharrison23) |  |  |  |
 | Brie Larson | [brielarson](https://www.instagram.com/brielarson/) | [brielarson](https://x.com/brielarson) | [brielarson](https://www.tiktok.com/@brielarson) | [Channel](https://www.youtube.com/channel/UC-wNUynE4AsewpS3W2WDr_g) |  |
 | Brooke Shields | [brookeshields](https://www.instagram.com/brookeshields/) | [BrookeShields](https://x.com/BrookeShields) | [brookeshieldsofficial](https://www.tiktok.com/@brookeshieldsofficial) |  | [BrookeShields](https://www.facebook.com/BrookeShields) |
 | Brooke Vincent | [brookelevivincent](https://www.instagram.com/brookelevivincent/) |  |  |  |  |
 | Camila Mendes | [camimendes](https://www.instagram.com/camimendes/) | [CamilaMendes](https://x.com/CamilaMendes) |  |  |  |
 | Camilla Luddington | [camillaluddington](https://www.instagram.com/camillaluddington/) | [camilluddington](https://x.com/camilluddington) |  |  |  |
 | Charlize Theron | [charlizeafrica](https://www.instagram.com/charlizeafrica/) | [CharlizeAfrica](https://x.com/CharlizeAfrica) | [charlizetheron902](https://www.tiktok.com/@charlizetheron902) | [Channel](https://www.youtube.com/channel/UClH52vb8-pvnRi2hvpfp5Sw) | [charlizetheron](https://www.facebook.com/charlizetheron) |
+| Chloë Grace Moretz | [chloegmoretz](https://www.instagram.com/chloegmoretz/) | [ChloeGMoretz](https://x.com/ChloeGMoretz) |  |  | [Chloë-Grace-Moretz-194285357573001](https://www.facebook.com/Chloë-Grace-Moretz-194285357573001) |
 | Chris Evans | [chrisevans](https://www.instagram.com/chrisevans/) | [ChrisEvans](https://x.com/ChrisEvans) |  |  | [ChrisEvans](https://www.facebook.com/ChrisEvans) |
 | Christina Hendricks | [actuallychristinahendricks](https://www.instagram.com/actuallychristinahendricks/) |  |  |  |  |
 | Christopher Lloyd | [mrchristopherlloyd](https://www.instagram.com/mrchristopherlloyd/) | [docbrownlloyd](https://x.com/docbrownlloyd) |  |  | [thechristopherlloyd](https://www.facebook.com/thechristopherlloyd) |
 | Claire Forlani | [therealclaireforlani](https://www.instagram.com/therealclaireforlani/) | [ClaireAForlani](https://x.com/ClaireAForlani) |  |  |  |
+| Daisy Wood-Davis | [daisy\_wood\_davis](https://www.instagram.com/daisy_wood_davis/) |  |  |  |  |
 | Daniela Melchior | [danielamelchior](https://www.instagram.com/danielamelchior/) | [MelchiorDaniela](https://x.com/MelchiorDaniela) |  |  | [itsdanielamelchior](https://www.facebook.com/itsdanielamelchior) |
+| Danny Dyer | [officialdannydyer](https://www.instagram.com/officialdannydyer/) | [MrDDyer](https://x.com/MrDDyer) |  |  |  |
 | Dove Cameron | [dovecameron](https://www.instagram.com/dovecameron/) | [DoveCameron](https://x.com/DoveCameron) | [dovecameron](https://www.tiktok.com/@dovecameron) | [Channel](https://www.youtube.com/channel/UCSnSe-5ECm9qdw69tT86Jxg) | [officialdovecameron](https://www.facebook.com/officialdovecameron) |
 | Drew Barrymore | [drewbarrymore](https://www.instagram.com/drewbarrymore/) | [DrewBarrymore](https://x.com/DrewBarrymore) | [drewbarrymore](https://www.tiktok.com/@drewbarrymore) |  | [DrewBarrymore](https://www.facebook.com/DrewBarrymore) |
 | Ellie Leach | [ellielouiseleach](https://www.instagram.com/ellielouiseleach/) |  |  |  |  |
 | Elnaaz Norouzi | [iamelnaaz](https://www.instagram.com/iamelnaaz/) | [\_iamnaaz\_](https://x.com/_iamnaaz_) |  |  | [ElnaazOfficial](https://www.facebook.com/ElnaazOfficial) |
 | Emilia Clarke | [emilia\_clarke](https://www.instagram.com/emilia_clarke/) | [emiliaclarke](https://x.com/emiliaclarke) |  | [Channel](https://www.youtube.com/channel/UCAboxq_TudTUwofvktpWhzw) | [emiliaclarke](https://www.facebook.com/emiliaclarke) |
+| Emily Atack | [emilyatack](https://www.instagram.com/emilyatack/) | [EmAtack](https://x.com/EmAtack) |  |  |  |
 | Emma Barton | [theemmabarton](https://www.instagram.com/theemmabarton/) | [EmmaBarton](https://x.com/EmmaBarton) |  |  |  |
 | Gemma Atkinson | [glouiseatkinson](https://www.instagram.com/glouiseatkinson/) | [MissGAtkinson](https://x.com/MissGAtkinson) |  |  |  |
 | Gerard Butler | [gerardbutler](https://www.instagram.com/gerardbutler/) | [GerardButler](https://x.com/GerardButler) |  |  | [GerardButler](https://www.facebook.com/GerardButler) |
 | Halle Berry | [halleberry](https://www.instagram.com/halleberry/) | [halleberry](https://x.com/halleberry) |  |  | [HalleBerry](https://www.facebook.com/HalleBerry) |
+| Hanako Greensmith | [hanakogreensmith](https://www.instagram.com/hanakogreensmith/) |  |  |  |  |
 | Hannah Waddingham |  | [hanwaddingham](https://x.com/hanwaddingham) |  | [Channel](https://www.youtube.com/channel/UCSZeEkN0v8hR2qyKQGrJN6Q) |  |
 | Hayley Atwell | [wellhayley](https://www.instagram.com/wellhayley/) |  |  |  |  |
 | Helen Flanagan | [hjgflanagan](https://www.instagram.com/hjgflanagan/) | [helenflanagan1](https://x.com/helenflanagan1) |  |  |  |
 | Idris Elba | [idriselba](https://www.instagram.com/idriselba/) | [idriselba](https://x.com/idriselba) | [idriselba](https://www.tiktok.com/@idriselba) | [Channel](https://www.youtube.com/channel/UCKwgxMjm8XMIxgoIclKoNkQ) | [idriselba](https://www.facebook.com/idriselba) |
+| Isabel Hodgins | [isabelhodgins](https://www.instagram.com/isabelhodgins/) |  |  |  |  |
 | James Gunn | [jamesgunn](https://www.instagram.com/jamesgunn/) | [JamesGunn](https://x.com/JamesGunn) |  |  | [jgunn](https://www.facebook.com/jgunn) |
 | Jason Momoa | [prideofgypsies](https://www.instagram.com/prideofgypsies/) | [PrideOfGypsiesJ](https://x.com/PrideOfGypsiesJ) |  | [Channel](https://www.youtube.com/channel/UCFxYS96QzxM9qSsT6ruFH1g) |  |
 | Jenna Coleman | [jenna\_coleman\_](https://www.instagram.com/jenna_coleman_/) | [Jenna\_Coleman\_](https://x.com/Jenna_Coleman_) |  |  |  |
@@ -70,9 +78,13 @@ Accounts come from Wikidata and haven't all been checked by hand. See [where the
 | Kaya Scodelario | [kayascods](https://www.instagram.com/kayascods/) | [kScodders](https://x.com/kScodders) |  |  | [Kaya-Scodelario-115475391875966](https://www.facebook.com/Kaya-Scodelario-115475391875966) |
 | Keeley Hawes | [misskeeleyhawes](https://www.instagram.com/misskeeleyhawes/) | [Misskeeleyhawes](https://x.com/Misskeeleyhawes) |  |  |  |
 | Kevin Sussman | [kevsussman](https://www.instagram.com/kevsussman/) | [KevinSussman](https://x.com/KevinSussman) |  |  |  |
+| Kym Marsh | [marsh\_kym](https://www.instagram.com/marsh_kym/) |  |  |  |  |
 | Laura Vandervoort | [lauravandervoort](https://www.instagram.com/lauravandervoort/) | [Vandiekins22](https://x.com/Vandiekins22) |  |  | [LauraVRocks](https://www.facebook.com/LauraVRocks) |
+| Lauren McQueen | [laurennmcqueen](https://www.instagram.com/laurennmcqueen/) | [lauren\_mcqueen](https://x.com/lauren_mcqueen) |  |  |  |
 | Leonardo DiCaprio | [leonardodicaprio](https://www.instagram.com/leonardodicaprio/) | [LeoDiCaprio](https://x.com/LeoDiCaprio) |  | [Channel](https://www.youtube.com/channel/UChlkJxkgWqVc11Cwuz1GSbg) | [LeonardoDiCaprio](https://www.facebook.com/LeonardoDiCaprio) |
 | Lili Reinhart | [lilireinhart](https://www.instagram.com/lilireinhart/) | [lilireinhart](https://x.com/lilireinhart) | [lilireinhart](https://www.tiktok.com/@lilireinhart) |  | [LiliReinhart](https://www.facebook.com/LiliReinhart) |
+| Louisa Lytton | [louisanastrilytton](https://www.instagram.com/louisanastrilytton/) |  |  |  |  |
+| Lucy-Jo Hudson | [lucyjo\_hudson](https://www.instagram.com/lucyjo_hudson/) |  |  |  |  |
 | Madelyn Cline | [madelyncline](https://www.instagram.com/madelyncline/) | [madelyncline](https://x.com/madelyncline) |  |  |  |
 | Maisie Smith | [maisiesmithofficial](https://www.instagram.com/maisiesmithofficial/) | [maisie\_smith\_](https://x.com/maisie_smith_) |  |  |  |
 | Mark Ruffalo | [markruffalo](https://www.instagram.com/markruffalo/) | [MarkRuffalo](https://x.com/MarkRuffalo) |  |  | [Mark\_\_Ruffalo](https://www.facebook.com/Mark__Ruffalo) |
@@ -80,6 +92,7 @@ Accounts come from Wikidata and haven't all been checked by hand. See [where the
 | Megan Fox | [meganfox](https://www.instagram.com/meganfox/) | [meganfox](https://x.com/meganfox) |  |  | [MeganFox](https://www.facebook.com/MeganFox) |
 | Melissa Barrera | [melissabarreram](https://www.instagram.com/melissabarreram/) | [melissabarreram](https://x.com/melissabarreram) |  |  | [MBMelissaBarrera](https://www.facebook.com/MBMelissaBarrera) |
 | Melissa Rauch | [melissarauch](https://www.instagram.com/melissarauch/) | [MelissaRauch](https://x.com/MelissaRauch) |  |  | [Melissarauchfanpage](https://www.facebook.com/Melissarauchfanpage) |
+| Michelle Hardwick | [missmichellehardwick](https://www.instagram.com/missmichellehardwick/) |  |  |  |  |
 | Michelle Monaghan | [michellemonaghan](https://www.instagram.com/michellemonaghan/) | [realmonaghan](https://x.com/realmonaghan) |  |  | [RealMonaghan](https://www.facebook.com/RealMonaghan) |
 | Michelle Pfeiffer | [michellepfeifferofficial](https://www.instagram.com/michellepfeifferofficial/) |  |  |  |  |
 | Millie Gibson | [milliegibbo](https://www.instagram.com/milliegibbo/) | [MillieGibson01](https://x.com/MillieGibson01) |  |  |  |
@@ -90,20 +103,24 @@ Accounts come from Wikidata and haven't all been checked by hand. See [where the
 | Nathalie Emmanuel | [nathalieemmanuel](https://www.instagram.com/nathalieemmanuel/) | [missnemmanuel](https://x.com/missnemmanuel) |  |  |  |
 | Olivia Munn | [oliviamunn](https://www.instagram.com/oliviamunn/) | [oliviamunn](https://x.com/oliviamunn) |  |  | [realoliviamunn](https://www.facebook.com/realoliviamunn) |
 | Pamela Anderson | [pamelaanderson](https://www.instagram.com/pamelaanderson/) |  |  |  | [pamelaandersonfoundation](https://www.facebook.com/pamelaandersonfoundation) |
+| Paula Lane | [paula\_laney](https://www.instagram.com/paula_laney/) |  |  |  |  |
 | Paulina Chávez | [paulinafchavez](https://www.instagram.com/paulinafchavez/) | [paulinafchavez](https://x.com/paulinafchavez) |  |  |  |
 | Penélope Cruz | [penelopecruzoficial](https://www.instagram.com/penelopecruzoficial/) | [PenelopeCruzOfi](https://x.com/PenelopeCruzOfi) |  |  | [PenelopeCruzOfficial](https://www.facebook.com/PenelopeCruzOfficial) |
 | Priyanka Chopra | [priyankachopra](https://www.instagram.com/priyankachopra/) | [priyankachopra](https://x.com/priyankachopra) |  | [Channel](https://www.youtube.com/channel/UCYHfntv8p9G4c5ihe2NQM2w) | [priyankachopra](https://www.facebook.com/priyankachopra) |
 | Rachel Brosnahan | [rachelbrosnahan](https://www.instagram.com/rachelbrosnahan/) | [RachelBros](https://x.com/RachelBros) | [rachelbrosnahan](https://www.tiktok.com/@rachelbrosnahan) |  | [Rachel-Brosnahan-1413348338902931](https://www.facebook.com/Rachel-Brosnahan-1413348338902931) |
 | Rachel Zegler | [rachelzegler](https://www.instagram.com/rachelzegler/) | [rachelzegler](https://x.com/rachelzegler) |  | [Channel](https://www.youtube.com/channel/UC5CpvBm5CdvMzLixwPjex6w) |  |
 | Rebecca Romijn | [rebeccaromijn](https://www.instagram.com/rebeccaromijn/) | [RebeccaRomijn](https://x.com/RebeccaRomijn) |  |  |  |
+| Rebecca Ryan | [rebeccaryan\_\_\_](https://www.instagram.com/rebeccaryan___/) |  |  |  |  |
 | Rose Byrne | [fullyrosebyrne](https://www.instagram.com/fullyrosebyrne/) |  |  |  |  |
 | Roxanne McKee | [roxanne\_mckee](https://www.instagram.com/roxanne_mckee/) | [Roxanne\_Mckee](https://x.com/Roxanne_Mckee) |  |  |  |
 | Ruby O'Donnell | [rubyodonnellx](https://www.instagram.com/rubyodonnellx/) |  |  |  |  |
 | Russell Crowe | [russellcrowe](https://www.instagram.com/russellcrowe/) | [russellcrowe](https://x.com/russellcrowe) |  |  | [russellcrowe](https://www.facebook.com/russellcrowe) |
 | Sacha Baron Cohen | [sachabaroncohen](https://www.instagram.com/sachabaroncohen/) | [SachaBaronCohen](https://x.com/SachaBaronCohen) |  |  | [SachaBaronCohen](https://www.facebook.com/SachaBaronCohen) |
+| Sair Khan | [sairkhan](https://www.instagram.com/sairkhan/) | [SairKhan](https://x.com/SairKhan) |  |  |  |
 | Salma Hayek | [salmahayek](https://www.instagram.com/salmahayek/) | [salmahayek](https://x.com/salmahayek) |  |  | [SalmaHayek](https://www.facebook.com/SalmaHayek) |
 | Sarah Jayne Dunn | [sarahjaynedunn](https://www.instagram.com/sarahjaynedunn/) | [sarahjaynedunn](https://x.com/sarahjaynedunn) | [sarahjaynedunn](https://www.tiktok.com/@sarahjaynedunn) |  |  |
 | Sebastian Stan | [imsebastianstan](https://www.instagram.com/imsebastianstan/) | [sebastianstan](https://x.com/sebastianstan) |  |  |  |
+| Shona McGarty | [shonabmx](https://www.instagram.com/shonabmx/) | [ShonaBM](https://x.com/ShonaBM) |  |  |  |
 | Simon Helberg | [iamsimonhelberg](https://www.instagram.com/iamsimonhelberg/) | [simonhelberg](https://x.com/simonhelberg) |  |  | [Simon-Helberg-128767097197216](https://www.facebook.com/Simon-Helberg-128767097197216) |
 | Sophie Turner | [sophiet](https://www.instagram.com/sophiet/) |  |  |  | [SophieTurnerOfficial](https://www.facebook.com/SophieTurnerOfficial) |
 | Stephanie Davis | [stephaniedavis88](https://www.instagram.com/stephaniedavis88/) | [stephanieannd](https://x.com/stephanieannd) |  |  |  |
@@ -113,6 +130,7 @@ Accounts come from Wikidata and haven't all been checked by hand. See [where the
 | Uma Thurman | [umathurman](https://www.instagram.com/umathurman/) | [umathurman](https://x.com/umathurman) |  |  | [umathurman](https://www.facebook.com/umathurman) |
 | Vanessa Hudgens | [vanessahudgens](https://www.instagram.com/vanessahudgens/) | [VanessaHudgens](https://x.com/VanessaHudgens) | [vanessahudgens](https://www.tiktok.com/@vanessahudgens) | [Channel](https://www.youtube.com/channel/UC0KHEl9mFR7kbEBF2_5j8lg) | [VanessaHudgens](https://www.facebook.com/VanessaHudgens) |
 | Walton Goggins | [waltongogginsbonafide](https://www.instagram.com/waltongogginsbonafide/) |  |  |  |  |
+| William Shatner | [williamshatner](https://www.instagram.com/williamshatner/) | [WilliamShatner](https://x.com/WilliamShatner) |  | [Channel](https://www.youtube.com/channel/UCKZjvgM4qMUKDpvXt1wpZYw) | [williamshatner](https://www.facebook.com/williamshatner) |
 | Woody Harrelson | [woodyharrelson](https://www.instagram.com/woodyharrelson/) | [WoodyHarrelson](https://x.com/WoodyHarrelson) |  |  | [woodyharrelson](https://www.facebook.com/woodyharrelson) |
 | Zoey Deutch | [zoeydeutch](https://www.instagram.com/zoeydeutch/) | [zoeydeutch](https://x.com/zoeydeutch) |  |  | [zoeydeutch](https://www.facebook.com/zoeydeutch) |
 
@@ -128,8 +146,11 @@ Accounts come from Wikidata and haven't all been checked by hand. See [where the
 | Adam Wharton | [adamwharton10](https://www.instagram.com/adamwharton10/) | [AdamWharton10](https://x.com/AdamWharton10) |  |  |  |
 | Adrien Truffert | [a.truffert](https://www.instagram.com/a.truffert/) |  |  |  |  |
 | Ainsley Maitland-Niles | [maitlandniles](https://www.instagram.com/maitlandniles/) | [MaitlandNiles](https://x.com/MaitlandNiles) |  |  |  |
+| Alan Shearer | [alanshearer](https://www.instagram.com/alanshearer/) |  |  |  |  |
+| Albert Adomah | [uncs37](https://www.instagram.com/uncs37/) |  |  |  |  |
 | Alejandro Garnacho |  | [agarnacho7](https://x.com/agarnacho7) |  |  |  |
 | Alessandro Del Piero | [alessandrodelpiero](https://www.instagram.com/alessandrodelpiero/) | [delpieroale](https://x.com/delpieroale) | [alessandrodelpiero](https://www.tiktok.com/@alessandrodelpiero) |  | [AlessandroDelPiero](https://www.facebook.com/AlessandroDelPiero) |
+| Alessia Russo | [alessia](https://www.instagram.com/alessia/) | [alessiarusso7](https://x.com/alessiarusso7) |  |  |  |
 | Alex Iwobi | [alexanderiwobi](https://www.instagram.com/alexanderiwobi/) | [alexiwobi](https://x.com/alexiwobi) |  |  |  |
 | Alex Scott | [alexscott](https://www.instagram.com/alexscott/) | [AlexScott\_7](https://x.com/AlexScott_7) |  |  |  |
 | Alex Scott | [alexscott2](https://www.instagram.com/alexscott2/) | [AlexScott](https://x.com/AlexScott) |  |  | [AlexScottOfficial](https://www.facebook.com/AlexScottOfficial) |
@@ -238,6 +259,7 @@ Accounts come from Wikidata and haven't all been checked by hand. See [where the
 | Gabriel Gudmundsson | [gudmundsson\_](https://www.instagram.com/gudmundsson_/) |  |  |  |  |
 | Gabriel Magalhães | [\_gabrielmagalhaes](https://www.instagram.com/_gabrielmagalhaes/) |  |  |  |  |
 | Gabriel Slonina | [gabrielslonina](https://www.instagram.com/gabrielslonina/) | [GabrielSlonina](https://x.com/GabrielSlonina) | [gagaslonina](https://www.tiktok.com/@gagaslonina) |  |  |
+| Gary Lineker | [garylineker](https://www.instagram.com/garylineker/) | [GaryLineker](https://x.com/GaryLineker) |  |  |  |
 | Georginio Rutter | [georginio.rutter](https://www.instagram.com/georginio.rutter/) |  |  |  |  |
 | Geovany Quenda | [gquenda07](https://www.instagram.com/gquenda07/) |  |  |  |  |
 | Gerónimo Rulli | [gerorulli](https://www.instagram.com/gerorulli/) | [gerorulli](https://x.com/gerorulli) |  |  | [gero.rulli](https://www.facebook.com/gero.rulli) |
@@ -296,6 +318,7 @@ Accounts come from Wikidata and haven't all been checked by hand. See [where the
 | Joel Latibeaudiere |  | [1jlatibeaudiere](https://x.com/1jlatibeaudiere) |  |  |  |
 | Joelinton | [joelinton34](https://www.instagram.com/joelinton34/) |  |  |  |  |
 | Johan Manzambi | [\_jkmanzambi](https://www.instagram.com/_jkmanzambi/) |  |  |  |  |
+| John McGinn | [johnmcginn7](https://www.instagram.com/johnmcginn7/) |  |  |  |  |
 | John Victor | [johnvictor](https://www.instagram.com/johnvictor/) |  |  |  |  |
 | Jonah Kusi-Asare | [jonah.kusi.asare](https://www.instagram.com/jonah.kusi.asare/) |  |  |  |  |
 | Jordan Henderson | [jordanhenderson](https://www.instagram.com/jordanhenderson/) | [JHenderson](https://x.com/JHenderson) |  |  | [Page](https://www.facebook.com/100044631420306) |
@@ -380,6 +403,7 @@ Accounts come from Wikidata and haven't all been checked by hand. See [where the
 | Maxim De Cuyper | [maxim.decuyper](https://www.instagram.com/maxim.decuyper/) |  |  |  |  |
 | Melker Ellborg |  | [MelkerEllborg](https://x.com/MelkerEllborg) |  |  |  |
 | Melvin Bard | [melvin\_bard](https://www.instagram.com/melvin_bard/) |  |  |  |  |
+| Micah Richards | [micahrichards](https://www.instagram.com/micahrichards/) | [MicahRichards](https://x.com/MicahRichards) |  |  | [MicahRichardsFootball](https://www.facebook.com/MicahRichardsFootball) |
 | Michael Kayode | [michaelkayode](https://www.instagram.com/michaelkayode/) |  |  |  |  |
 | Michael Keane | [michaelkeane93](https://www.instagram.com/michaelkeane93/) | [michaelkeane04](https://x.com/michaelkeane04) |  |  |  |
 | Michael Svoboda | [michaelsvoboda30](https://www.instagram.com/michaelsvoboda30/) |  |  |  |  |
@@ -544,6 +568,7 @@ Accounts come from Wikidata and haven't all been checked by hand. See [where the
 | Jisoo | [sooyaaa\_\_](https://www.instagram.com/sooyaaa__/) |  | [jisoo](https://www.tiktok.com/@jisoo) | [Channel](https://www.youtube.com/channel/UCRE-097LGtx_Zo7LrHvkycA) |  |
 | Justin Bieber | [lilbieber](https://www.instagram.com/lilbieber/) | [justinbieber](https://x.com/justinbieber) | [justinbieber](https://www.tiktok.com/@justinbieber) | [Channel](https://www.youtube.com/channel/UCIwFjwMjI0y7PDBVEO9-bkQ) | [JustinBieber](https://www.facebook.com/JustinBieber) |
 | Katy Perry | [katyperry](https://www.instagram.com/katyperry/) | [katyperry](https://x.com/katyperry) | [katyperry](https://www.tiktok.com/@katyperry) | [Channel](https://www.youtube.com/channel/UCYvmuw-JtVrTZQ-7Y4kd63Q) | [katyperry](https://www.facebook.com/katyperry) |
+| Keisha Buchanan | [keishabuchanan](https://www.instagram.com/keishabuchanan/) | [keisha\_buchanan](https://x.com/keisha_buchanan) |  |  |  |
 | Kesha | [kesha](https://www.instagram.com/kesha/) |  | [kesha](https://www.tiktok.com/@kesha) | [Channel](https://www.youtube.com/channel/UCh1bAdm-p_kpf_-a2vpCyHw) | [kesha](https://www.facebook.com/kesha) |
 | Kimberley Walsh | [kimberleywalshofficial](https://www.instagram.com/kimberleywalshofficial/) |  |  |  | [Kimberleywalshofficial](https://www.facebook.com/Kimberleywalshofficial) |
 | Kimberly Wyatt | [kimberlywyatt](https://www.instagram.com/kimberlywyatt/) | [KimberlyKWyatt](https://x.com/KimberlyKWyatt) | [kimberlywyatt](https://www.tiktok.com/@kimberlywyatt) |  | [KimberlyWyatt](https://www.facebook.com/KimberlyWyatt) |
@@ -558,6 +583,7 @@ Accounts come from Wikidata and haven't all been checked by hand. See [where the
 | Shakira | [shakira](https://www.instagram.com/shakira/) | [shakira](https://x.com/shakira) | [shakira](https://www.tiktok.com/@shakira) | [Channel](https://www.youtube.com/channel/UCYLNGLIzMhRTi6ZOLjAPSmw) | [shakira](https://www.facebook.com/shakira) |
 | Shania Twain | [shaniatwain](https://www.instagram.com/shaniatwain/) | [ShaniaTwain](https://x.com/ShaniaTwain) | [shaniatwain](https://www.tiktok.com/@shaniatwain) | [Channel](https://www.youtube.com/channel/UCadSacAVwG-QH6tWzjrmjxA) | [ShaniaTwain](https://www.facebook.com/ShaniaTwain) |
 | Sophie Ellis-Bextor | [sophieellisbextor](https://www.instagram.com/sophieellisbextor/) | [SophieEB](https://x.com/SophieEB) | [sophieebtiktok](https://www.tiktok.com/@sophieebtiktok) | [Channel](https://www.youtube.com/channel/UCpkrQUdi_LpvwGbOcoM9aHg) |  |
+| Suzanne Shaw | [suzi\_shaw](https://www.instagram.com/suzi_shaw/) | [SuzanneShaw](https://x.com/SuzanneShaw) |  |  | [suzanneshawofficial](https://www.facebook.com/suzanneshawofficial) |
 | Taylor Swift | [taylorswift](https://www.instagram.com/taylorswift/) | [taylorswift13](https://x.com/taylorswift13) | [taylorswift](https://www.tiktok.com/@taylorswift) | [Channel](https://www.youtube.com/channel/UCqECaJ8Gagnn7YCbPEzWH6g) | [TaylorSwift](https://www.facebook.com/TaylorSwift) |
 | Tina Barrett | [misstinaannbarrett](https://www.instagram.com/misstinaannbarrett/) | [realtinab1](https://x.com/realtinab1) |  |  | [officialtinabarrett](https://www.facebook.com/officialtinabarrett) |
 | Tiësto | [tiesto](https://www.instagram.com/tiesto/) | [tiesto](https://x.com/tiesto) | [tiesto](https://www.tiktok.com/@tiesto) | [Channel](https://www.youtube.com/channel/UCO59y9XJIJZS5i86lUOvMGA) | [tiesto](https://www.facebook.com/tiesto) |
@@ -584,6 +610,7 @@ Accounts come from Wikidata and haven't all been checked by hand. See [where the
 | Fallon Sherrock | [fsherrock](https://www.instagram.com/fsherrock/) | [Fsherrock](https://x.com/Fsherrock) | [Fallon1994](https://www.tiktok.com/@Fallon1994) |  | [fallonsherrockofficial](https://www.facebook.com/fallonsherrockofficial) |
 | Fernando Alonso | [fernandoalo\_oficial](https://www.instagram.com/fernandoalo_oficial/) | [alo\_oficial](https://x.com/alo_oficial) |  | [Channel](https://www.youtube.com/channel/UCwvrVuFiKDuZl1AUM-pTKKA) | [FernandoAlonsoOficial](https://www.facebook.com/FernandoAlonsoOficial) |
 | George Russell | [georgerussell63](https://www.instagram.com/georgerussell63/) | [GeorgeRussell63](https://x.com/GeorgeRussell63) |  |  |  |
+| Jenson Button | [jensonbutton](https://www.instagram.com/jensonbutton/) | [JensonButton](https://x.com/JensonButton) |  |  | [JensonButtonOfficialPage](https://www.facebook.com/JensonButtonOfficialPage) |
 | Jessica Ennis-Hill | [jessicaennishill](https://www.instagram.com/jessicaennishill/) | [J\_Ennis](https://x.com/J_Ennis) |  |  | [JessicaEnnisHill](https://www.facebook.com/JessicaEnnisHill) |
 | John Cena | [johncena](https://www.instagram.com/johncena/) | [JohnCena](https://x.com/JohnCena) | [johncena](https://www.tiktok.com/@johncena) |  | [johncena](https://www.facebook.com/johncena) |
 | Jutta Leerdam | [juttaleerdam](https://www.instagram.com/juttaleerdam/) |  | [juttaleerdam](https://www.tiktok.com/@juttaleerdam) |  |  |
@@ -600,6 +627,7 @@ Accounts come from Wikidata and haven't all been checked by hand. See [where the
 | The Miz | [mikethemiz](https://www.instagram.com/mikethemiz/) | [mikethemiz](https://x.com/mikethemiz) |  |  | [themizwwe](https://www.facebook.com/themizwwe) |
 | Tyson Fury | [tysonfury](https://www.instagram.com/tysonfury/) | [Tyson\_Fury](https://x.com/Tyson_Fury) |  |  | [TysonFuryGypsyKing](https://www.facebook.com/TysonFuryGypsyKing) |
 | Valtteri Bottas | [valtteribottas](https://www.instagram.com/valtteribottas/) | [ValtteriBottas](https://x.com/ValtteriBottas) |  | [Channel](https://www.youtube.com/channel/UC2XIdC1gBNNXsH7iFdEaX-A) | [ValtteriBottas](https://www.facebook.com/ValtteriBottas) |
+| Zak Brown | [zbrownceo](https://www.instagram.com/zbrownceo/) |  |  |  |  |
 | Zelina Vega | [theatrinidad](https://www.instagram.com/theatrinidad/) |  |  | [Channel](https://www.youtube.com/channel/UCoB26E_W5r78hCgxbrbH_jg) | [WWEZelina](https://www.facebook.com/WWEZelina) |
 
 ## Politics
@@ -619,29 +647,40 @@ Accounts come from Wikidata and haven't all been checked by hand. See [where the
 | Brooke Monk | [brookemonk](https://www.instagram.com/brookemonk/) |  | [brookemonk\_](https://www.tiktok.com/@brookemonk_) | [Channel](https://www.youtube.com/channel/UC73sF-7Ihcs1HpnXEEXZ2ew) |  |
 | Carol Vorderman | [carolvorders](https://www.instagram.com/carolvorders/) | [carolvorders](https://x.com/carolvorders) |  |  |  |
 | Charli D'Amelio | [charlidamelio](https://www.instagram.com/charlidamelio/) | [charlidamelio](https://x.com/charlidamelio) | [charlidamelio](https://www.tiktok.com/@charlidamelio) | [Channel](https://www.youtube.com/channel/UCi3OE-aN09WOcN9d2stCvPg) | [thecharlidamelio](https://www.facebook.com/thecharlidamelio) |
+| Chloe Madeley | [madeleychloe](https://www.instagram.com/madeleychloe/) | [MadeleyChloe](https://x.com/MadeleyChloe) |  |  |  |
 | Chris Harris | [harrismonkey](https://www.instagram.com/harrismonkey/) | [harrismonkey](https://x.com/harrismonkey) |  |  |  |
 | David Attenborough | [davidattenborough](https://www.instagram.com/davidattenborough/) |  |  | [Channel](https://www.youtube.com/channel/UC3p3WtGCfeVRvt3ytWNHQAg) |  |
 | Elle Brooke | [thedumbledong](https://www.instagram.com/thedumbledong/) | [ellebrookeuk](https://x.com/ellebrookeuk) | [iamellebrooke](https://www.tiktok.com/@iamellebrooke) | [Channel](https://www.youtube.com/channel/UC0CAiBisspaWdGkVWXKoY6w) |  |
 | Ellie Taylor | [elliejanetaylor](https://www.instagram.com/elliejanetaylor/) | [EllieJaneTaylor](https://x.com/EllieJaneTaylor) |  |  | [EllieTaylorComedy](https://www.facebook.com/EllieTaylorComedy) |
+| Emma Willis | [emmawillisofficial](https://www.instagram.com/emmawillisofficial/) | [EmmaWillis](https://x.com/EmmaWillis) |  |  |  |
 | Gemma Collins | [gemmacollins](https://www.instagram.com/gemmacollins/) | [missgemcollins](https://x.com/missgemcollins) |  |  | [Gemma-Collins-Official](https://www.facebook.com/Gemma-Collins-Official) |
+| Georgia Toffolo | [georgiatoffolo](https://www.instagram.com/georgiatoffolo/) | [ToffTalks](https://x.com/ToffTalks) | [georgiatoffolo](https://www.tiktok.com/@georgiatoffolo) | [Channel](https://www.youtube.com/channel/UCRt3fS5rzMGivpNknEOVJlQ) | [tofftalks](https://www.facebook.com/tofftalks) |
+| Gino D'Acampo | [iamginodacampo](https://www.instagram.com/iamginodacampo/) | [Ginofantastico](https://x.com/Ginofantastico) |  |  |  |
 | Gordon Ramsay | [gordongram](https://www.instagram.com/gordongram/) | [GordonRamsay](https://x.com/GordonRamsay) | [gordonramsayofficial](https://www.tiktok.com/@gordonramsayofficial) | [Channel](https://www.youtube.com/channel/UCIEv3lZ_tNXHzL3ox-_uUGQ) | [gordonramsay](https://www.facebook.com/gordonramsay) |
 | Haliey Welch | [hay\_welch](https://www.instagram.com/hay_welch/) |  | [hay\_welch](https://www.tiktok.com/@hay_welch) |  | [Page](https://www.facebook.com/61562342760453) |
+| Harry Hill | [mrharryhill](https://www.instagram.com/mrharryhill/) | [HarryHill](https://x.com/HarryHill) |  |  | [officialharryhill](https://www.facebook.com/officialharryhill) |
 | Helen Skelton | [helenskelton](https://www.instagram.com/helenskelton/) | [HelenSkelton](https://x.com/HelenSkelton) |  |  |  |
 | Holly Willoughby | [hollywilloughby](https://www.instagram.com/hollywilloughby/) | [hollywills](https://x.com/hollywills) |  |  | [hollywilloughby](https://www.facebook.com/hollywilloughby) |
 | Jake Paul | [jakepaul](https://www.instagram.com/jakepaul/) | [jakepaul](https://x.com/jakepaul) | [jakepaul](https://www.tiktok.com/@jakepaul) | [Channel](https://www.youtube.com/channel/UCcgVECVN4OKV6DH1jLkqmcA) | [jakepaul](https://www.facebook.com/jakepaul) |
 | Jonathan Ross | [mewossy](https://www.instagram.com/mewossy/) | [wossy](https://x.com/wossy) |  |  |  |
+| Josie Gibson | [josiegibson85](https://www.instagram.com/josiegibson85/) |  |  |  |  |
+| Kady McDermott | [kadymcdermott](https://www.instagram.com/kadymcdermott/) |  |  |  |  |
 | Kaleb Cooper | [cooper\_kaleb](https://www.instagram.com/cooper_kaleb/) |  |  |  |  |
 | Katie Piper | [katiepiper\_](https://www.instagram.com/katiepiper_/) | [KatiePiper\_](https://x.com/KatiePiper_) | [katiepiper\_](https://www.tiktok.com/@katiepiper_) |  | [katiepiperofficial](https://www.facebook.com/katiepiperofficial) |
+| Katie Price | [katieprice](https://www.instagram.com/katieprice/) | [MissKatiePrice](https://x.com/MissKatiePrice) |  |  | [katieprice](https://www.facebook.com/katieprice) |
 | Kelly Osbourne | [kellyosbourne](https://www.instagram.com/kellyosbourne/) | [KellyOsbourne](https://x.com/KellyOsbourne) |  | [Channel](https://www.youtube.com/channel/UCPJPc3HYiXZ1Ooqgpk8g-5Q) | [KellyOsbourne](https://www.facebook.com/KellyOsbourne) |
 | Khloé Kardashian | [khloekardashian](https://www.instagram.com/khloekardashian/) | [khloekardashian](https://x.com/khloekardashian) |  | [Channel](https://www.youtube.com/channel/UCJy0RHFC64EC-kqWOfhCb_g) | [KhloeKardashian](https://www.facebook.com/KhloeKardashian) |
 | Kourtney Kardashian | [kourtneykardash](https://www.instagram.com/kourtneykardash/) | [kourtneykardash](https://x.com/kourtneykardash) | [kourtneykardashian](https://www.tiktok.com/@kourtneykardashian) |  | [KourtneyKardashian](https://www.facebook.com/KourtneyKardashian) |
 | Laura Whitmore | [thewhitmore](https://www.instagram.com/thewhitmore/) | [thewhitmore](https://x.com/thewhitmore) | [thewhitmore](https://www.tiktok.com/@thewhitmore) |  |  |
+| Lisa Snowdon | [lisa\_snowdon](https://www.instagram.com/lisa_snowdon/) |  |  |  |  |
+| Lucy Verasamy | [lucyweather](https://www.instagram.com/lucyweather/) | [LucyWeather](https://x.com/LucyWeather) |  |  |  |
 | Matilda Ramsay | [tillyramsay](https://www.instagram.com/tillyramsay/) |  | [tillyramsay](https://www.tiktok.com/@tillyramsay) |  |  |
 | Maura Higgins | [maurahiggins](https://www.instagram.com/maurahiggins/) |  |  |  |  |
 | MrBeast | [mrbeast](https://www.instagram.com/mrbeast/) | [MrBeast](https://x.com/MrBeast) | [mrbeast](https://www.tiktok.com/@mrbeast) | [Channel](https://www.youtube.com/channel/UCX6OQ3DkcsbYNE6H8uQQuVA) | [MrBeast6000](https://www.facebook.com/MrBeast6000) |
 | Nadiya Bychkova | [nadiyabychkova](https://www.instagram.com/nadiyabychkova/) | [nadiyabychkova](https://x.com/nadiyabychkova) |  |  |  |
 | Natalie Pinkham | [natalie\_pinkham](https://www.instagram.com/natalie_pinkham/) | [NataliePinkham](https://x.com/NataliePinkham) |  |  |  |
 | Polly James | [pollyjames](https://www.instagram.com/pollyjames/) | [PollyJames](https://x.com/PollyJames) |  |  |  |
+| Princess Andre | [princess\_andre](https://www.instagram.com/princess_andre/) |  |  |  |  |
 | Renee Paquette | [reneepaquette](https://www.instagram.com/reneepaquette/) |  |  |  | [UnfilteredRenee](https://www.facebook.com/UnfilteredRenee) |
 | Sian Welby | [sianwelby](https://www.instagram.com/sianwelby/) | [Sianwelby](https://x.com/Sianwelby) | [sianwelby](https://www.tiktok.com/@sianwelby) |  |  |
 | Stacey Solomon | [staceysolomon](https://www.instagram.com/staceysolomon/) | [StaceySolomon](https://x.com/StaceySolomon) | [staceysolomon](https://www.tiktok.com/@staceysolomon) |  | [staceysolomon](https://www.facebook.com/staceysolomon) |
@@ -657,7 +696,7 @@ Accounts come from Wikidata and haven't all been checked by hand. See [where the
 
 ## Where the handles come from
 
-Everything here is also in [people.csv](people.csv). Every handle comes from [Wikidata](https://www.wikidata.org/), which anyone can edit. Nobody has checked each account by hand, and accounts change hands and names, so look for the platform's own verification badge before relying on one.
+Everything here is also in [people.csv](people.csv). Handles come from [Wikidata](https://www.wikidata.org/), which anyone can edit, except where the `instagram_source` column links to the page that shows the handle instead. The accounts themselves haven't been opened to check them, and they change hands and names, so look for the platform's own verification badge before relying on one.
 
 This is an independent list. It isn't run by, or connected to, anyone on it.
 
@@ -666,7 +705,7 @@ This is an independent list. It isn't run by, or connected to, anyone on it.
 - Adults with a Wikidata entry who are known for their public work.
 - Public accounts only. No private or second accounts, and no fan pages.
 - Never contact details, addresses, family or relationships.
-- Where sources disagree about an account, it is left out.
+- Where sources disagree and it isn't clear which account is right, it is left out.
 
 ## Corrections and removals
 
