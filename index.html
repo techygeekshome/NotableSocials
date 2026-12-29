@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Notable Socials: the social media directory</title>
+<meta name="description" content="Look up the social media accounts of footballers, actors, musicians, models and other public figures.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%23ffd21f'/><text x='16' y='24' font-family='Arial' font-weight='900' font-size='22' text-anchor='middle'>N</text></svg>">
+<style>
+:root { color-scheme: light; --ink: #17150f; --yellow: #ffd21f; --paper: #fffdf4; --line: #d9d3bd; --soft: #625c4a; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 16px/1.45 "Helvetica Neue", Arial, sans-serif; }
+a { color: inherit; }
+:focus-visible { outline: 3px solid #0a57d0; outline-offset: 2px; }
+.wrap { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+header { background: var(--yellow); border-bottom: 3px solid var(--ink); }
+header .wrap { padding-top: 34px; padding-bottom: 28px; }
+h1 { margin: 0; font: 900 clamp(38px, 8vw, 76px)/.95 "Arial Black", Arial, sans-serif; letter-spacing: -.045em; }
+header p { margin: 14px 0 0; font-size: 18px; max-width: 56ch; }
+.tools { position: sticky; top: 0; z-index: 1; background: var(--paper); border-bottom: 1px solid var(--ink); }
+.tools .wrap { display: grid; grid-template-columns: 1fr auto auto; gap: 10px; padding-top: 12px; padding-bottom: 10px; }
+input, select { font: inherit; color: inherit; background: #fff; border: 2px solid var(--ink); border-radius: 0; padding: 9px 11px; min-width: 0; width: 100%; }
+label span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+#letters { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 2px; font-weight: 700; font-size: 14px; }
+#letters a { min-width: 26px; padding: 4px 6px; text-align: center; text-decoration: none; }
+#letters a:hover { background: var(--yellow); }
+#count { margin: 20px 0 0; color: var(--soft); }
+h2 { margin: 26px 0 0; padding: 0 10px; background: var(--ink); color: var(--yellow); font: 900 22px/34px "Arial Black", Arial, sans-serif; scroll-margin-top: 130px; }
+ul { list-style: none; margin: 0; padding: 0; }
+.person { display: grid; grid-template-columns: 250px 1fr; gap: 4px 20px; padding: 10px; border-bottom: 1px solid var(--line); }
+.person b { display: block; font-size: 17px; }
+.person small { color: var(--soft); font-size: 14px; }
+.links { display: flex; flex-wrap: wrap; gap: 4px 20px; align-items: baseline; }
+.links a { text-decoration: none; overflow-wrap: anywhere; padding: 2px 0; }
+.links a i { font-style: normal; color: var(--soft); font-size: 14px; margin-right: 5px; }
+.links a u { text-decoration-color: #b99a00; text-underline-offset: 3px; }
+.links a:hover u { background: var(--yellow); }
+footer { margin-top: 50px; padding: 26px 0 50px; border-top: 3px solid var(--ink); }
+footer p { max-width: 70ch; margin: 0 0 12px; }
+@media (max-width: 640px) {
+  .tools .wrap { grid-template-columns: 1fr 1fr; }
+  .search { grid-column: 1 / -1; }
+  #letters { flex-wrap: nowrap; overflow-x: auto; }
+  .person { grid-template-columns: 1fr; padding: 12px 0; }
+  .person div:first-child { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
+}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <h1>Notable Socials</h1>
+  <p>Look up the social media accounts of footballers, actors, musicians, models and other public figures.</p>
+</div></header>
+<div class="tools"><div class="wrap">
+  <label class="search"><span>Search by name or handle</span><input id="q" type="search" placeholder="Search a name or @handle" autocomplete="off"></label>
+  <label><span>Profession</span><select id="group"><option value="">Everyone</option></select></label>
+  <label><span>Platform</span><select id="platform"><option value="">Any platform</option></select></label>
+  <nav id="letters" aria-label="Jump to a letter"></nav>
+</div></div>
+<main class="wrap">
+  <p id="count" role="status">Loading the directory…</p>
+  <div id="list"></div>
+</main>
+<footer><div class="wrap">
+  <p>Handles come from <a href="https://www.wikidata.org/">Wikidata</a>, which anyone can edit, and accounts change hands and names. Check for the platform's own verification badge before you rely on one.</p>
+  <p>This is an independent list. It isn't run by, or connected to, anyone on it. To correct or remove an entry, <a href="https://github.com/techygeekshome/NotableSocials/issues">open an issue on GitHub</a>.</p>
+  <p><a href="people.csv" download>Download the full list (CSV)</a></p>
+</div></footer>
+<script>
+const PLATFORMS = {
+  instagram: ["Instagram", h => "https://www.instagram.com/" + h + "/"],
+  x: ["X", h => "https://x.com/" + h],
+  tiktok: ["TikTok", h => "https://www.tiktok.com/@" + h],
+  youtube: ["YouTube", h => "https://www.youtube.com/channel/" + h],
+  facebook: ["Facebook", h => "https://www.facebook.com/" + h],
+};
+const $ = id => document.getElementById(id);
+const plain = s => s.normalize("NFD").replace(/\p{M}/gu, "").replace(/ø/gi, "o").replace(/ł/gi, "l").toLowerCase();
+const el = (tag, text, cls) => { const e = document.createElement(tag); if (text) e.textContent = text; if (cls) e.className = cls; return e; };
+const initial = p => { const c = plain(p.name)[0].toUpperCase(); return /[A-Z]/.test(c) ? c : "#"; };
+let people = [];
+
+// Minimal CSV: check.py guarantees no quotes or commas inside values.
+function parse(text) {
+  const [head, ...rows] = text.trim().split(/\r?\n/).map(l => l.split(","));
+  return rows.map(r => Object.fromEntries(head.map((k, i) => [k, r[i]])));
+}
+
+function row(p) {
+  const li = el("li", "", "person"), who = el("div"), links = el("div", "", "links");
+  who.append(el("b", p.name), el("small", p.group));
+  for (const [key, [label, url]] of Object.entries(PLATFORMS)) {
+    if (!p[key]) continue;
+    const a = el("a");
+    a.href = url(encodeURIComponent(p[key]));
+    a.rel = "noopener nofollow";
+    // YouTube and some Facebook values are ID codes, not names worth showing.
+    const code = key === "youtube" || /^\d+$/.test(p[key]);
+    a.append(...(code ? [el("u", label)] : [el("i", label), el("u", (key === "facebook" ? "" : "@") + p[key])]));
+    a.setAttribute("aria-label", `${p.name} on ${label}`);
+    links.append(a);
+  }
+  li.append(who, links);
+  return li;
+}
+
+function draw() {
+  const q = plain($("q").value.trim().replace(/^@/, "")), g = $("group").value, pl = $("platform").value;
+  const found = people.filter(p => (!g || p.group === g) && (!pl || p[pl]) && (!q || p.search.includes(q)));
+  $("count").textContent = found.length ? `${found.length} ${found.length === 1 ? "person" : "people"}` : "Nobody matches. Try a shorter name, or choose Everyone and Any platform.";
+  const list = $("list"), letters = $("letters");
+  list.replaceChildren(); letters.replaceChildren();
+  let last, ul;
+  for (const p of found) {
+    const c = initial(p);
+    if (c !== last) {
+      const h = el("h2", c); h.id = "letter-" + c;
+      ul = el("ul"); list.append(h, ul);
+      const a = el("a", c); a.href = "#letter-" + c; letters.append(a);
+      last = c;
+    }
+    ul.append(row(p));
+  }
+}
+
+fetch("people.csv").then(r => { if (!r.ok) throw Error(r.status); return r.text(); }).then(text => {
+  people = parse(text);
+  for (const p of people) p.search = plain([p.name, p.instagram, p.x, p.tiktok].join(" "));
+  people.sort((a, b) => plain(a.name) < plain(b.name) ? -1 : 1);
+  for (const g of [...new Set(people.map(p => p.group))].sort()) $("group").append(new Option(g, g));
+  for (const [key, [label]] of Object.entries(PLATFORMS)) $("platform").append(new Option(label, key));
+  for (const id of ["q", "group", "platform"]) $(id).addEventListener("input", draw);
+  draw();
+}).catch(() => { $("count").textContent = "The directory didn't load. Refresh the page to try again."; });
+</script>
+</body>
+</html>
