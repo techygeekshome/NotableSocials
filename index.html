@@ -73,6 +73,9 @@ const PLATFORMS = {
   tiktok: ["TikTok", h => "https://www.tiktok.com/@" + h],
   youtube: ["YouTube", h => "https://www.youtube.com/channel/" + h],
   facebook: ["Facebook", h => "https://www.facebook.com/" + h],
+  threads: ["Threads", h => "https://www.threads.com/@" + h],
+  bluesky: ["Bluesky", h => "https://bsky.app/profile/" + h],
+  pinterest: ["Pinterest", h => "https://www.pinterest.com/" + h + "/"],
 };
 const $ = id => document.getElementById(id);
 const plain = s => s.normalize("NFD").replace(/\p{M}/gu, "").replace(/ø/gi, "o").replace(/ł/gi, "l").toLowerCase();
@@ -126,7 +129,7 @@ function draw() {
 
 fetch("people.csv").then(r => { if (!r.ok) throw Error(r.status); return r.text(); }).then(text => {
   people = parse(text);
-  for (const p of people) p.search = plain([p.name, p.instagram, p.x, p.tiktok].join(" "));
+  for (const p of people) p.search = plain([p.name, p.instagram, p.x, p.tiktok, p.threads, p.bluesky, p.pinterest].join(" "));
   people.sort((a, b) => plain(a.name) < plain(b.name) ? -1 : 1);
   for (const g of [...new Set(people.map(p => p.group))].sort()) $("group").append(new Option(g, g));
   for (const [key, [label]] of Object.entries(PLATFORMS)) $("platform").append(new Option(label, key));

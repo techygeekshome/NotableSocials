@@ -5,7 +5,8 @@ least WAIT_DAYS later. Handles with an instagram_source were checked by hand and
 import csv, datetime, json, re, time, urllib.parse, urllib.request
 import build
 
-PROPS = {"instagram": "P2003", "x": "P2002", "tiktok": "P7085", "youtube": "P2397", "facebook": "P2013"}
+PROPS = {"instagram": "P2003", "x": "P2002", "tiktok": "P7085", "youtube": "P2397", "facebook": "P2013",
+         "threads": "P11892", "bluesky": "P12361", "pinterest": "P3836"}
 WAIT_DAYS = 6
 MAX_CHANGES = 60  # more than this in one week means something is wrong, so publish nothing
 
@@ -50,6 +51,8 @@ def differences(row, claims):
         if k == "instagram" and row["instagram_source"]:
             continue
         found = list({v.lower(): v for v in values(claims, prop) if re.fullmatch(build.PATTERNS[k], v)}.values())
+        if k == "threads" and row["instagram"]:  # Threads uses the Instagram username, so a different one is out of date
+            found = [v for v in found if v.lower() == row["instagram"].lower()]
         if row[k].lower() in [v.lower() for v in found]:
             continue
         new = found[0] if len(found) == 1 or found and k == "youtube" else ""  # several and no way to tell: leave it out
@@ -111,12 +114,14 @@ def main():
 
 def self_check():
     claim = lambda v, rank="normal", **q: {"rank": rank, "qualifiers": q, "mainsnak": {"snaktype": "value", "datavalue": {"value": v}}}
-    row = {"instagram": "a", "x": "", "tiktok": "", "youtube": "", "facebook": "", "instagram_source": ""}
+    row = {**dict.fromkeys(PROPS, ""), "instagram": "a", "instagram_source": ""}
     assert differences(row, {"P2003": [claim("A")]}) == {}
     assert differences(row, {"P2003": [claim("b")], "P2002": [claim("bad handle!")]}) == {"instagram": "b"}
     assert differences(row, {"P2003": [claim("b"), claim("c")]}) == {"instagram": ""}
     assert differences(row, {"P2003": [claim("a", P582=[1]), claim("b")]}) == {"instagram": "b"}
     assert differences({**row, "instagram_source": "https://example.com"}, {"P2003": [claim("b")]}) == {}
+    assert differences(row, {"P2003": [claim("a")], "P11892": [claim("a")]}) == {"threads": "a"}
+    assert differences(row, {"P2003": [claim("a")], "P11892": [claim("old")]}) == {}
     assert differences(row, {"P570": [claim("x")]}) == {"died": "yes"}
     day = datetime.date(2026, 1, 8)
     assert settle({"k": "b"}, {}, day) == ({}, {"k": {"value": "b", "since": "2026-01-08"}})
