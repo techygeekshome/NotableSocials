@@ -6,7 +6,7 @@ import csv, datetime, json, re, time, urllib.parse, urllib.request
 import build
 
 PROPS = {"instagram": "P2003", "x": "P2002", "tiktok": "P7085", "youtube": "P2397", "facebook": "P2013",
-         "threads": "P11892", "bluesky": "P12361", "pinterest": "P3836"}
+         "threads": "P11892", "bluesky": "P12361", "pinterest": "P3836", "truthsocial": "P10858"}
 WAIT_DAYS = 6
 MAX_CHANGES = 60  # more than this in one week means something is wrong, so publish nothing
 

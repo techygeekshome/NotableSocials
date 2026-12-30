@@ -2,7 +2,7 @@
 import csv, re
 
 PATTERNS = {"instagram": r"[\w.]{1,30}", "x": r"\w{1,15}", "tiktok": r"[\w.]{1,24}", "youtube": r"UC[\w-]{22}", "facebook": r"[\w.%-]+",
-            "threads": r"[\w.]{1,30}", "bluesky": r"[a-zA-Z0-9-]+(\.[a-zA-Z0-9-]+)+", "pinterest": r"[\w.-]{1,30}", "wikidata": r"Q\d+"}
+            "threads": r"[\w.]{1,30}", "bluesky": r"[a-zA-Z0-9-]+(\.[a-zA-Z0-9-]+)+", "pinterest": r"[\w.-]{1,30}", "truthsocial": r"\w{1,30}", "wikidata": r"Q\d+"}
 
 
 def main():
@@ -21,7 +21,8 @@ def main():
 
     SITES = {"instagram": ("Instagram", "https://www.instagram.com/{}/"), "x": ("X", "https://x.com/{}"), "tiktok": ("TikTok", "https://www.tiktok.com/@{}"),
              "youtube": ("YouTube", "https://www.youtube.com/channel/{}"), "facebook": ("Facebook", "https://www.facebook.com/{}"),
-             "threads": ("Threads", "https://www.threads.com/@{}"), "bluesky": ("Bluesky", "https://bsky.app/profile/{}"), "pinterest": ("Pinterest", "https://www.pinterest.com/{}/")}
+             "threads": ("Threads", "https://www.threads.com/@{}"), "bluesky": ("Bluesky", "https://bsky.app/profile/{}"), "pinterest": ("Pinterest", "https://www.pinterest.com/{}/"),
+             "truthsocial": ("Truth Social", "https://truthsocial.com/@{}")}
     groups = sorted({r["group"] for r in rows}, key=lambda g: (g == "Other", g))
     out = [f"**{len(rows)} people.** Jump to: " + " · ".join(f"[{g}](#{g.lower().replace(' ', '-')}) ({sum(r['group'] == g for r in rows)})" for g in groups)]
     for g in groups:
