@@ -24,7 +24,7 @@ def main():
              "threads": ("Threads", "https://www.threads.com/@{}"), "bluesky": ("Bluesky", "https://bsky.app/profile/{}"), "pinterest": ("Pinterest", "https://www.pinterest.com/{}/"),
              "truthsocial": ("Truth Social", "https://truthsocial.com/@{}")}
     groups = sorted({r["group"] for r in rows}, key=lambda g: (g == "Other", g))
-    out = [f"**{len(rows)} people.** Jump to: " + " · ".join(f"[{g}](#{g.lower().replace(' ', '-')}) ({sum(r['group'] == g for r in rows)})" for g in groups)]
+    out = [f"**{len(rows)} listings.** Jump to: " + " · ".join(f"[{g}](#{g.lower().replace(' ', '-')}) ({sum(r['group'] == g for r in rows)})" for g in groups)]
     for g in groups:
         out += [f"\n## {g}\n", "| Name | " + " | ".join(n for n, _ in SITES.values()) + " |", "|---" * (len(SITES) + 1) + "|"]
         for r in rows:
@@ -36,7 +36,7 @@ def main():
     head, rest = readme.split("<!-- list start -->")
     tail = rest.split("<!-- list end -->")[1]
     open("README.md", "w", encoding="utf-8", newline="\n").write(head + "<!-- list start -->\n" + "\n".join(out) + "\n<!-- list end -->" + tail)
-    print(len(rows), "people, no problems, README.md updated")
+    print(len(rows), "listings, no problems, README.md updated")
 
 
 if __name__ == "__main__":

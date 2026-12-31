@@ -8,7 +8,8 @@ import build
 PROPS = {"instagram": "P2003", "x": "P2002", "tiktok": "P7085", "youtube": "P2397", "facebook": "P2013",
          "threads": "P11892", "bluesky": "P12361", "pinterest": "P3836", "truthsocial": "P10858"}
 WAIT_DAYS = 6
-LEAVE_OUT = {"itzyofficial", "izone.official12", "exidofficial"}  # accounts Wikidata gives to one person but that belong to their band
+LEAVE_OUT = {"izone.official12", "audi_f1stars",  # not the official account of the entry Wikidata puts it on
+             "ucewtp2ohp1qgd0mdxzon8xw", "ucdtl5zqzu2bp_cff_gjpx-q", "uc0gpunoyhu44as3-nxys7rg"}  # YouTube's automatic "Topic" channels
 MAX_CHANGES = 60  # more than this in one week means something is wrong, so publish nothing
 
 
@@ -134,7 +135,7 @@ def self_check():
     assert differences({**row, "instagram_source": "https://example.com"}, {"P2003": [claim("b")]}) == {}
     assert differences(row, {"P2003": [claim("a")], "P11892": [claim("a")]}) == {"threads": "a"}
     assert differences(row, {"P2003": [claim("a")], "P11892": [claim("old")]}) == {}
-    assert differences(row, {"P2003": [claim("a")], "P2002": [claim("ITZYOfficial")]}) == {}
+    assert differences(row, {"P2003": [claim("a")], "P2002": [claim("izone.official12")]}) == {}
     assert differences(row, {"P570": [claim("x")]}) == {"died": "yes"}
     two = [{**row, "wikidata": "Q1"}, {**row, "wikidata": "Q2", "instagram": "b", "x": "band"}]
     assert drop_shared({"Q1 x": "Band", "Q1 tiktok": "me", "Q2 instagram": "", "Q1 died": "yes"}, two) == {"Q1 tiktok": "me", "Q2 instagram": "", "Q1 died": "yes"}

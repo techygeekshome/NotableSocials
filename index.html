@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Notable Socials: the social media directory</title>
-<meta name="description" content="Look up the social media accounts of footballers, actors, musicians, models and other public figures.">
+<meta name="description" content="Look up the social media accounts of footballers, actors, musicians, influencers and other public figures, plus football clubs, F1 teams and K-pop groups.">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%23ffd21f'/><text x='16' y='24' font-family='Arial' font-weight='900' font-size='22' text-anchor='middle'>N</text></svg>">
 <style>
 :root { color-scheme: light; --ink: #17150f; --yellow: #ffd21f; --paper: #fffdf4; --line: #d9d3bd; --soft: #625c4a; }
@@ -49,11 +49,11 @@ footer p { max-width: 70ch; margin: 0 0 12px; }
 <body>
 <header><div class="wrap">
   <h1>Notable Socials</h1>
-  <p>Look up the social media accounts of footballers, actors, musicians, models and other public figures.</p>
+  <p>Look up the social media accounts of footballers, actors, musicians, influencers and other public figures, plus football clubs, F1 teams and K-pop groups.</p>
 </div></header>
 <div class="tools"><div class="wrap">
   <label class="search"><span>Search by name or handle</span><input id="q" type="search" placeholder="Search a name or @handle" autocomplete="off"></label>
-  <label><span>Profession</span><select id="group"><option value="">Everyone</option></select></label>
+  <label><span>Category</span><select id="group"><option value="">All categories</option></select></label>
   <label><span>Platform</span><select id="platform"><option value="">Any platform</option></select></label>
   <nav id="letters" aria-label="Jump to a letter"></nav>
 </div></div>
@@ -112,7 +112,7 @@ function row(p) {
 function draw() {
   const q = plain($("q").value.trim().replace(/^@/, "")), g = $("group").value, pl = $("platform").value;
   const found = people.filter(p => (!g || p.group === g) && (!pl || p[pl]) && (!q || p.search.includes(q)));
-  $("count").textContent = found.length ? `${found.length} ${found.length === 1 ? "person" : "people"}` : "Nobody matches. Try a shorter name, or choose Everyone and Any platform.";
+  $("count").textContent = found.length ? `${found.length} ${found.length === 1 ? "listing" : "listings"}` : "Nothing matches. Try a shorter name, or choose All categories and Any platform.";
   const list = $("list"), letters = $("letters");
   list.replaceChildren(); letters.replaceChildren();
   let last, ul;
