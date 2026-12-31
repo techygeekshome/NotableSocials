@@ -8,6 +8,7 @@ import build
 PROPS = {"instagram": "P2003", "x": "P2002", "tiktok": "P7085", "youtube": "P2397", "facebook": "P2013",
          "threads": "P11892", "bluesky": "P12361", "pinterest": "P3836", "truthsocial": "P10858"}
 WAIT_DAYS = 6
+LEAVE_OUT = {"itzyofficial", "izone.official12", "exidofficial"}  # accounts Wikidata gives to one person but that belong to their band
 MAX_CHANGES = 60  # more than this in one week means something is wrong, so publish nothing
 
 
@@ -50,7 +51,7 @@ def differences(row, claims):
     for k, prop in PROPS.items():
         if k == "instagram" and row["instagram_source"]:
             continue
-        found = list({v.lower(): v for v in values(claims, prop) if re.fullmatch(build.PATTERNS[k], v)}.values())
+        found = list({v.lower(): v for v in values(claims, prop) if re.fullmatch(build.PATTERNS[k], v) and v.lower() not in LEAVE_OUT}.values())
         if k == "threads" and row["instagram"]:  # Threads uses the Instagram username, so a different one is out of date
             found = [v for v in found if v.lower() == row["instagram"].lower()]
         if row[k].lower() in [v.lower() for v in found]:
@@ -59,6 +60,17 @@ def differences(row, claims):
         if new != row[k]:
             out[k] = new
     return out
+
+
+def drop_shared(diffs, rows):
+    """Leave out an account that more than one person points to: it belongs to their band or team, not to them."""
+    users = {}
+    for r in rows:
+        for k in PROPS:
+            for v in (r[k], diffs.get(f"{r['wikidata']} {k}")):
+                if v:
+                    users.setdefault((k, v.lower()), set()).add(r["wikidata"])
+    return {key: v for key, v in diffs.items() if len(users.get((key.split()[1], v.lower()), ())) < 2}
 
 
 def settle(diffs, waiting, today):
@@ -86,7 +98,7 @@ def main():
             print("no longer on Wikidata, left as it is:", r["name"])
             continue
         diffs.update({f"{r['wikidata']} {k}": v for k, v in differences(r, claims[r["wikidata"]]).items()})
-    ready, still = settle(diffs, waiting, today)
+    ready, still = settle(drop_shared(diffs, rows), waiting, today)
     if len(ready) > MAX_CHANGES:
         raise SystemExit(f"{len(ready)} changes at once looks wrong, nothing changed")
 
@@ -122,7 +134,10 @@ def self_check():
     assert differences({**row, "instagram_source": "https://example.com"}, {"P2003": [claim("b")]}) == {}
     assert differences(row, {"P2003": [claim("a")], "P11892": [claim("a")]}) == {"threads": "a"}
     assert differences(row, {"P2003": [claim("a")], "P11892": [claim("old")]}) == {}
+    assert differences(row, {"P2003": [claim("a")], "P2002": [claim("ITZYOfficial")]}) == {}
     assert differences(row, {"P570": [claim("x")]}) == {"died": "yes"}
+    two = [{**row, "wikidata": "Q1"}, {**row, "wikidata": "Q2", "instagram": "b", "x": "band"}]
+    assert drop_shared({"Q1 x": "Band", "Q1 tiktok": "me", "Q2 instagram": "", "Q1 died": "yes"}, two) == {"Q1 tiktok": "me", "Q2 instagram": "", "Q1 died": "yes"}
     day = datetime.date(2026, 1, 8)
     assert settle({"k": "b"}, {}, day) == ({}, {"k": {"value": "b", "since": "2026-01-08"}})
     assert settle({"k": "b"}, {"k": {"value": "b", "since": "2026-01-01"}}, day) == ({"k": "b"}, {})
